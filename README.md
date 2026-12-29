@@ -13,13 +13,25 @@
 
 ## 받는 법
 
-1. [MongGameTranslator-1.0.1-win-x64.zip](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/download/v1.0.1/MongGameTranslator-1.0.1-win-x64.zip)을 받아요.
+1. [MongGameTranslator-1.0.2-win-x64.zip](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/download/v1.0.2/MongGameTranslator-1.0.2-win-x64.zip)을 받아요.
 2. 압축 파일을 마우스 오른쪽 버튼으로 누르고 「압축 모두 풀기」를 선택해요.
-3. 풀린 `MongGameTranslator-1.0.1-win-x64` 폴더에서 `MongGameTranslatorPC.exe`를 실행해요. 폴더 안의 파일은 그대로 두세요.
+3. 풀린 `MongGameTranslator-1.0.2-win-x64` 폴더에서 `MongGameTranslatorPC.exe`를 실행해요. 폴더 안의 파일은 그대로 두세요.
 4. 처음 켜면 설정 › 번역에서 번역 엔진을 골라요. PLaMo는 앱에서 모델을 받으면 PC 안에서 번역할 수 있고, 온라인 엔진은 본인의 API 키가 필요해요.
 
 압축 파일 SHA-256:
-`4c8ea03426fe91ddefdddeb7bb3f6a89bc88fa59ba6d49b8e69e35f8c1db0286`
+`387dc135976e5a5945459a5f26d96d4d388531a6eff93435e238cf8f84d68407`
+
+## 업데이트 현황
+
+날짜는 한국 시간 기준이에요.
+
+- **2026-12-30 [v1.0.2](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/tag/v1.0.2)**
+  - 후킹할 때 이름이 잘려 나오던 문제를 고쳤어요. 말하는 사람의 이름을 대사 앞에 붙여서 보여 줘요.
+  - 「후킹 선택 → 수동」에서 이름, 대사, 선택지를 따로 고를 수 있어요. 선택지는 여러 줄을 고를 수 있어요.
+- **2026-12-30 [v1.0.1](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/tag/v1.0.1)**
+  - 게임을 후킹으로 번역할 때 번역창 색이 게임 대사창 색을 바로 따라가요.
+  - 번역창 자리를 다시 정할 때 나던 오류를 고쳤어요.
+  - 앱을 켜면 항상 전체 화면 모드로 시작해요.
 
 ## 「Windows의 PC 보호」 경고가 뜨면
 
