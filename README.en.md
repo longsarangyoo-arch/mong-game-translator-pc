@@ -4,7 +4,7 @@
 
 Mong Game Translator reads game dialogue and displays translations. On Windows, it can translate PC games through text hooking or screen OCR, and console games connected through a capture card.
 
-[Download version 1.0.2](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/download/v1.0.2/MongGameTranslator-1.0.2-win-x64.zip). Extract the entire ZIP file and run `MongGameTranslatorPC.exe` inside the extracted folder. The file is not code-signed, so Windows may show a SmartScreen warning. If you downloaded it from this repository, select **More info**, then **Run anyway**.
+[Download version 1.0.3](https://github.com/longsarangyoo-arch/mong-game-translator-pc/releases/download/v1.0.3/MongGameTranslator-1.0.3-win-x64.zip). Extract the entire ZIP file and run `MongGameTranslatorPC.exe` inside the extracted folder. The file is not code-signed, so Windows may show a SmartScreen warning. If you downloaded it from this repository, select **More info**, then **Run anyway**.
 
 Requires Windows 10 version 2004 (build 19041) or later, or Windows 11, on x64. Microsoft Edge WebView2 Runtime and the Microsoft Visual C++ Redistributable (x64) are also required. The .NET runtime is included. Screen OCR is built in; optional text hooking requires a separate installation of LunaTranslator or Textractor. To update, download and extract the new ZIP file.
 
